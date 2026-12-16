@@ -1,0 +1,45 @@
+{
+  "username": "xyss415",
+  "terminal": {
+    "host": "xyss415@github",
+    "windowTitle": "xyss415@github: ~/profile",
+    "prompt": "xyss415@github:~$ ",
+    "rows": [
+      { "key": "OS", "value": "Windows 11, Android" },
+      { "key": "Uptime", "dynamic": "uptime" },
+      { "key": "Languages", "dynamic": "languages" },
+      { "key": "Focus", "value": "web tools · browser game patches" },
+      { "key": "Contact", "dynamic": "contact" },
+      { "key": "Stats", "dynamic": "stats" }
+    ]
+  },
+  "contact": {
+    "website": "https://xyss415.github.io/diy-pc/",
+    "email": "g415318@qq.com"
+  },
+  "buttons": [
+    { "id": "website", "label": "WEBSITE", "href": "https://xyss415.github.io/diy-pc/", "icon": "globe" },
+    { "id": "stronghold", "label": "STRONGHOLD", "href": "https://github.com/xyss415/stronghold-landscape", "icon": "code" },
+    { "id": "github", "label": "GITHUB", "href": "https://github.com/xyss415", "icon": "github" },
+    { "id": "email", "label": "EMAIL", "href": "mailto:g415318@qq.com", "icon": "mail" }
+  ],
+  "heatmap": {
+    "title": "contributions in the last year",
+    "levels": ["#161b22", "#0e4429", "#006d32", "#26a641", "#39d353"]
+  },
+  "theme": {
+    "bg": "#0d1117",
+    "panel": "#161b22",
+    "panelBorder": "#30363d",
+    "line": "#21262d",
+    "text": "#c9d1d9",
+    "bright": "#e6edf3",
+    "dim": "#8b949e",
+    "dimmer": "#484f58",
+    "accent": "#e3b341",
+    "accent2": "#58a6ff",
+    "green": "#3fb950",
+    "red": "#ff5f56",
+    "yellow": "#ffbd2e"
+  }
+}
