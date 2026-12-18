@@ -13,5 +13,5 @@
 </p>
 
 <p align="center">
-  <img src="assets/heatmap.svg?v=2ebe6a6c" alt="17 contributions in the last year" width="960" />
+  <img src="assets/heatmap.svg?v=516c5a06" alt="17 contributions in the last year" width="960" />
 </p>
