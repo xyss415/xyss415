@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/terminal.svg?v=523b684b" alt="xyss415@github terminal card" width="960" />
+  <img src="assets/terminal.svg?v=992cf63e" alt="xyss415@github terminal card" width="960" />
 </p>
 
 <p align="center">
@@ -13,5 +13,5 @@
 </p>
 
 <p align="center">
-  <img src="assets/heatmap.svg?v=83b3225f" alt="17 contributions in the last year" width="960" />
+  <img src="assets/heatmap.svg?v=e774aae5" alt="17 contributions in the last year" width="960" />
 </p>
